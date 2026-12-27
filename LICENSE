@@ -717,7 +717,7 @@ Public License instead of this License.  But first, please read
 */
 
 /*
-    StablePixel shader
+    StaticShade shader
     Experimental static spatial dithering shader
     for ShaderGlass.
 
