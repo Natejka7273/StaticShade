@@ -68,7 +68,7 @@ patterns of these colors, similar in principle to
 traditional newspaper halftoning.
 
 The resulting image is grainier, but this approach may
-reduce the need for temporal dithering in some display
+reduce or eliminate temporal dithering in some display
 pipelines.
 
 Higher pixel density displays may make the resulting
