@@ -3,6 +3,8 @@
 **Free, open-source static spatial dithering shaders for
 [ShaderGlass](https://github.com/mausimus/ShaderGlass).**
 
+**(Update: also tested working on android using [ShaderVulkan](https://github.com/Eduzyrtin/ShaderVulkan). The shaders will possibly work on anything that accepts Retroarch slang presets. Test at your own risk.)**
+
 StaticShade is an experimental project for people who
 suspect they are sensitive to temporal dithering, frame
 rate control (FRC), pixel inversion or other forms of
