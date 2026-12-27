@@ -119,7 +119,7 @@ displays.
 5. Under Input, select the desired desktop monitor.
 6. Set Input Pixel Size to 1x.
 7. Select **Shader > Import custom**.
-8. Open `StablePixel.slangp` from the extracted folder.
+8. Open `StaticShade.slangp` from the extracted folder.
 9. Open **Shader > Parameters** to adjust settings.
 10. Press `Ctrl + Shift + G` to toggle fullscreen.
 
@@ -143,13 +143,13 @@ to make future setup easier.
 
 | Shader | Purpose |
 |---|---|
-| StablePixel | Recommended starting point. Adjustable tone, noise and custom RGB levels. |
+| StaticShade | Recommended starting point. Adjustable tone, noise and custom RGB levels. |
 | BlueNoise_Improved | Simple spatial dithering with synchronized RGB thresholds. |
 | BlueNoise_Original_Fixed | Corrected version of the original Libretro blue-noise shader. |
 
-### 1. StablePixel — Recommended
+### 1. StaticShade — Recommended
 
-File: `StablePixel.slangp`
+File: `StaticShade.slangp`
 
 A configurable static blue-noise shader developed
 specifically for this project.
@@ -289,7 +289,7 @@ intermediate RGB intensity levels.
 
 ## Experimental custom RGB levels
 
-StablePixel includes an experimental feature for users
+StaticShade includes an experimental feature for users
 who wish to investigate whether their particular display
 has temporally stable intermediate intensity levels.
 
@@ -332,7 +332,7 @@ endpoint-only shader output.
 
 ## Diagnostic test patterns
 
-StablePixel includes a diagnostic mode intended for
+StaticShade includes a diagnostic mode intended for
 microscope or camera testing.
 
 | Test mode | Output |
@@ -403,25 +403,25 @@ The following folder structure must be preserved:
 StaticShade/
 ├── BlueNoise_Original_Fixed.slangp
 ├── BlueNoise_Improved.slangp
-├── StablePixel.slangp
+├── StaticShade.slangp
 └── shaders/
     ├── BlueNoise_Original_Fixed.slang
     ├── BlueNoise_Improved.slang
-    ├── StablePixel.slang
+    ├── StaticShade.slang
     └── blue-noise/
         └── LDR_RGB1_0.png
 ```
 
 ### The image appears too dark or too bright
 
-Try StablePixel and adjust the Tone curve parameter.
+Try StaticShade and adjust the Tone curve parameter.
 
 Lower values generally brighten midtones.
 
 ### Gray areas contain colored speckles
 
 Try BlueNoise_Improved, or enable Synchronize RGB noise
-in StablePixel.
+in StaticShade.
 
 ### The image appears too grainy
 
@@ -433,7 +433,7 @@ but may reintroduce temporal modulation.
 
 ### The screen becomes a solid color
 
-Check whether StablePixel's diagnostic test mode is
+Check whether StaticShade's diagnostic test mode is
 enabled. Set it back to 0.
 
 ### How do I exit fullscreen?
