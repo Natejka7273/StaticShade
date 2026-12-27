@@ -18,6 +18,34 @@
  * uses blue noise texture from http://momentsingraphics.de/BlueNoise.html
  */
 
+ /*
+ * StaticShade - BlueNoise_Improved
+ *
+ * Modified by Natejka7273, December 2026.
+ *
+ * Based on the blue-noise dithering shader by gizmo98
+ * from the Libretro Slang shader collection.
+ *
+ * Original source:
+ * https://github.com/libretro/slang-shaders/blob/master/dithering/shaders/blue_noise.slang
+ *
+ * Modifications:
+ * - Added explicit texture coordinate wrapping to prevent
+ *   out-of-bounds blue-noise texture reads.
+ * - Synchronized RGB noise thresholds in color mode to
+ *   reduce colored speckling in neutral areas.
+ * - Retained optional monochrome rendering.
+ * - Associated preset defaults to one bit per RGB channel.
+ *
+ * The original copyright and license notice is retained above.
+ * This modified version is distributed under the GNU General
+ * Public License version 3 or later.
+ *
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ *
+ * Project: https://github.com/Natejka7273/StaticShade
+ */
+
 layout(push_constant) uniform Push
 {
 	vec4 SourceSize;
