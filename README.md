@@ -485,7 +485,7 @@ textures by Christoph Peters.
 
 Portions of the project were developed with AI assistance.
 
-See [Credits and acknowledgments](credits.md).
+See [Credits and acknowledgments](CREDITS.md).
 
 ## License
 
