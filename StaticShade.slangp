@@ -1,6 +1,6 @@
 shaders = "1"
 
-shader0 = "shaders/StablePixel.slang"
+shader0 = "shaders/StaticShade.slang"
 filter_linear0 = "false"
 scale_type0 = "viewport"
 
