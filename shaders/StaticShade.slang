@@ -1,7 +1,7 @@
 #version 450
 
 /*
- * StaticShade - StablePixel
+ * StaticShade - Shader
  *
  * Experimental static blue-noise desktop quantization
  * shader for ShaderGlass / RetroArch Slang.
