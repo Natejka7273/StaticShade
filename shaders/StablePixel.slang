@@ -1,13 +1,47 @@
 #version 450
 
 /*
-    StablePixel
-    Static blue-noise desktop quantization
-    for ShaderGlass / RetroArch Slang
-
-    Requires LDR_RGB1_0.png via the associated preset.
-    Noise texture by Christoph Peters / Moments in Graphics.
-*/
+ * StaticShade - StablePixel
+ *
+ * Experimental static blue-noise desktop quantization
+ * shader for ShaderGlass / RetroArch Slang.
+ *
+ * Developed for the StaticShade project by Natejka7273
+ * with AI assistance, December 2026.
+ *
+ * Project:
+ * https://github.com/Natejka7273/StaticShade
+ *
+ * Features:
+ * - Static screen-space blue-noise dithering.
+ * - Optional endpoint-only RGB quantization.
+ * - Configurable intermediate RGB intensity levels.
+ * - Adjustable tone curve and dithering strength.
+ * - Optional synchronized RGB thresholds.
+ * - Optional monochrome rendering.
+ * - Diagnostic RGB test patterns.
+ *
+ * Requires LDR_RGB1_0.png via the associated preset.
+ * Blue-noise texture by Christoph Peters, CC0.
+ * https://momentsingraphics.de/BlueNoise.html
+ *
+ * This program is free software: you can redistribute it
+ * and/or modify it under the terms of the GNU General
+ * Public License as published by the Free Software
+ * Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ *
+ * This program is distributed in the hope that it will
+ * be useful, but WITHOUT ANY WARRANTY; without even the
+ * implied warranty of MERCHANTABILITY or FITNESS FOR A
+ * PARTICULAR PURPOSE. See the GNU General Public License
+ * for more details.
+ *
+ * No guarantee is made regarding physical display flicker,
+ * temporal dithering elimination or visual comfort.
+ *
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
 
 layout(push_constant) uniform Push
 {
