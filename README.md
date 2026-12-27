@@ -502,4 +502,4 @@ The included blue-noise texture is CC0.
 
 This software is provided without warranty.
 
-See [LICENSE](LICENSE) and [credits.md](credits.md).
+See [LICENSE](LICENSE) and [CREDITS.md](CREDITS.md).
