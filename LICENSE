@@ -672,3 +672,65 @@ may consider it more useful to permit linking proprietary applications with
 the library.  If this is what you want to do, use the GNU Lesser General
 Public License instead of this License.  But first, please read
 <https://www.gnu.org/licenses/why-not-lgpl.html>.
+
+/*
+    StaticShade - BlueNoise_Original_Fixed shader
+
+    Based on the blue-noise dithering shader by gizmo98.
+    Original copyright (C) 2023 gizmo98.
+
+    Modified by Natejka7273, December 2026.
+
+    Modifications include:
+    - Corrected blue-noise texture coordinate wrapping.
+
+    Original source:
+    https://github.com/libretro/slang-shaders
+
+    Distributed under the GNU General Public
+    License version 3 or later.
+
+    SPDX-License-Identifier: GPL-3.0-or-later
+*/
+
+/*
+    StaticShade - BlueNoise_Improved shader
+
+    Based on the blue-noise dithering shader by gizmo98.
+    Original copyright (C) 2023 gizmo98.
+
+    Modified by Natejka7273, December 2026.
+
+    Modifications include:
+    - Corrected blue-noise texture coordinate wrapping.
+    - Removed temporal pattern changes.
+    - Added optional synchronized RGB thresholds.
+    - Added accessibility-oriented parameters.
+
+    Original source:
+    https://github.com/libretro/slang-shaders
+
+    Distributed under the GNU General Public
+    License version 3 or later.
+
+    SPDX-License-Identifier: GPL-3.0-or-later
+*/
+
+/*
+    StablePixel shader
+    Experimental static spatial dithering shader
+    for ShaderGlass.
+
+    Developed by Natejka7273, 2026.
+
+    https://github.com/Natejka7273/StaticShade
+
+    Licensed under the GNU General Public License
+    version 3 or later.
+
+    SPDX-License-Identifier: GPL-3.0-or-later
+
+    Provided without warranty.
+    No guarantee of dithering elimination or
+    improvement in visual comfort.
+*/
