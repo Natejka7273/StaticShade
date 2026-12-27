@@ -202,8 +202,9 @@ vec3 quantizeStable(vec3 inputRGB, vec3 noise)
 
 void main()
 {
-    // Diagnostic mode bypasses dithering and
-    // displays an exact requested channel code.
+    // Diagnostic mode bypasses shader quantization
+    // and requests an exact digital channel code.
+    // Downstream display processing may alter it.
 
     if (params.TEST_MODE > 0.5)
     {
