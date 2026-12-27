@@ -74,15 +74,15 @@ These modified versions are distributed under the GNU
 General Public License version 3 or later, as permitted
 by the original shader's license.
 
-## StablePixel
+## StaticShade
 
 The following files were developed for the StaticShade
 project with AI assistance:
 
-- `shaders/StablePixel.slang`
-- `StablePixel.slangp`
+- `shaders/StaticShade.slang`
+- `StaticShade.slangp`
 
-StablePixel is a custom implementation of static spatial
+StaticShade is a custom implementation of static spatial
 quantization with configurable intensity levels, tone
 adjustment, RGB threshold synchronization, monochrome
 rendering and diagnostic test patterns.
