@@ -1,56 +1,146 @@
 # Credits and acknowledgments
 
+StaticShade is an independent experimental collection of
+static spatial dithering shaders for ShaderGlass.
+
+Project maintainer: [Natejka7273](https://github.com/Natejka7273)
+
+https://github.com/Natejka7273/StaticShade
+
 ## ShaderGlass
 
-This project is designed for use with ShaderGlass,
-an open-source desktop shader application developed
-by mausimus.
+StaticShade is designed for use with
+[ShaderGlass](https://github.com/mausimus/ShaderGlass),
+an open-source desktop shader application developed by
+mausimus and contributors.
 
-https://github.com/mausimus/ShaderGlass
+ShaderGlass is distributed separately and is not included
+in this repository.
 
-ShaderGlass is distributed separately and is not
-affiliated with this project.
+StaticShade is not affiliated with or endorsed by ShaderGlass
+or its developers.
 
-## RetroArch Slang Shaders
+## Original RetroArch blue-noise shader
 
-Some shaders in this repository are based on or
-modified from the RetroArch Slang shader collection.
+The following files are modified versions of the blue-noise
+dithering shader and preset from the Libretro Slang shader
+collection:
 
-https://github.com/libretro/slang-shaders
+- `shaders/BlueNoise_Original_Fixed.slang`
+- `BlueNoise_Original_Fixed.slangp`
+- `shaders/BlueNoise_Improved.slang`
+- `BlueNoise_Improved.slangp`
 
-In particular:
+Original shader:
 
-- Blue-noise dithering shader by gizmo98
-- Bayer dithering shader by gizmo98
+[blue_noise.slang](https://github.com/libretro/slang-shaders/blob/master/dithering/shaders/blue_noise.slang)
 
-Original copyright (C) 2023 gizmo98.
+Original preset:
 
-Original license: GNU GPL version 2 or later.
+[blue_noise.slangp](https://github.com/libretro/slang-shaders/blob/master/dithering/blue_noise.slangp)
 
-Applicable original copyright notices are retained
+Original shader copyright (C) 2023 gizmo98.
+
+Original shader license: GNU General Public License
+version 2 or later.
+
+The original shader also acknowledges texture anti-aliasing
+code by Ikaros:
+
+https://www.shadertoy.com/view/ldsSRX
+
+Original copyright and attribution notices have been retained
 in the respective shader source files.
 
-## Blue-noise textures
+### StaticShade modifications
 
-Blue-noise textures by Christoph Peters.
+Modified by Natejka7273, December 2026.
 
-https://momentsingraphics.de/BlueNoise.html
+`BlueNoise_Original_Fixed`:
 
-License: CC0 1.0 Universal (public domain dedication).
+- Added explicit blue-noise texture coordinate wrapping
+  to prevent out-of-bounds texture reads.
+- Updated the preset to reference the modified shader.
+- Changed the default color depth to one bit per channel.
 
-## Inspiration
+`BlueNoise_Improved`:
 
-This project was inspired by discussions in the
-r/PWM_Sensitive, r/screensensitive, and ledstrain.org 
-communities and the idea of using static
-spatial dithering to reduce reliance on temporal color modulation.
+- Includes the texture coordinate wrapping correction.
+- Synchronizes RGB noise thresholds to reduce colored
+  speckling in neutral areas.
+- Updates the accompanying preset and default color depth.
 
-This is an independent project and is not affiliated
-with or endorsed by any other projects or developers.
+These modified versions are distributed under the GNU
+General Public License version 3 or later, as permitted
+by the original shader's license.
 
-## Development
+## StablePixel
 
-Portions of the project were developed with AI
-assistance.
+The following files were developed for the StaticShade
+project with AI assistance:
 
-Community testing and contributions are welcome.
+- `shaders/StablePixel.slang`
+- `StablePixel.slangp`
+
+StablePixel is a custom implementation of static spatial
+quantization with configurable intensity levels, tone
+adjustment, RGB threshold synchronization, monochrome
+rendering and diagnostic test patterns.
+
+It uses the RetroArch Slang shader format and the
+blue-noise texture credited below.
+
+License: GNU General Public License version 3 or later.
+
+## Blue-noise texture
+
+The following texture is included in this repository:
+
+`shaders/blue-noise/LDR_RGB1_0.png`
+
+Blue-noise texture by Christoph Peters.
+
+Original texture collection:
+
+[Free blue noise textures — Moments in Graphics](https://momentsingraphics.de/BlueNoise.html)
+
+License:
+
+[CC0 1.0 Universal — Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/)
+
+The texture retains its original CC0 status and is not
+subject to the GPL licensing terms of the shader code.
+
+## Inspiration and community
+
+This project was inspired by discussions about temporal
+dithering, FRC, pixel inversion and display sensitivity
+in the following communities:
+
+- [LEDStrain](https://ledstrain.org/)
+- [r/PWM_Sensitive](https://www.reddit.com/r/PWM_Sensitive/)
+- [r/screensensitive](https://www.reddit.com/r/screensensitive/)
+
+StaticShade is an independent project. It does not use
+unmentioned software or source code and is not affiliated
+with or endorsed by any other developers.
+
+## AI-assisted development
+
+AI assistance was used in researching, developing and
+documenting portions of this project.
+
+The shader source code is provided publicly to allow
+independent inspection, testing and improvement.
+
+## Licensing
+
+Unless otherwise noted, StaticShade shader code, presets
+and project documentation are distributed under the
+GNU General Public License version 3 or later
+(SPDX: GPL-3.0-or-later).
+
+Third-party materials retain their applicable licenses
+and attribution notices.
+
+See [LICENSE](LICENSE) for the full GNU GPL version 3 text.
